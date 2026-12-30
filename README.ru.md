@@ -122,9 +122,6 @@ chrome-portable/
 ---
 
 <a id="license"></a>
-## ⚖️ Лицензия и компоненты
+## ⚖️ Лицензия
 
 - Лицензия: [MIT](LICENSE).
-- Модуль портативности: [ca-x/vivaldi_plus](https://github.com/ca-x/vivaldi_plus) / [Bush2021/chrome_plus](https://github.com/Bush2021/chrome_plus).
-- Опциональный прокси: [Alexey71/opera-proxy](https://github.com/Alexey71/opera-proxy).
-- Архиватор: [7-Zip](https://7-zip.org/) (`7zr.exe`).

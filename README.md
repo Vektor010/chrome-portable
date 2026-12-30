@@ -122,9 +122,6 @@ chrome-portable/
 ---
 
 <a id="license"></a>
-## ⚖️ License & Credits
+## ⚖️ License
 
 - Licensed under the [MIT License](LICENSE).
-- Portable enhancement DLLs: [ca-x/vivaldi_plus](https://github.com/ca-x/vivaldi_plus) / [Bush2021/chrome_plus](https://github.com/Bush2021/chrome_plus).
-- Optional built-in proxy: [Alexey71/opera-proxy](https://github.com/Alexey71/opera-proxy).
-- Archiver: [7-Zip](https://7-zip.org/) (`7zr.exe`).
