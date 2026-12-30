@@ -1,0 +1,15 @@
+# Portable runtime data (never commit user profiles or binaries)
+App/
+User Data/
+Cache/
+Backup/
+logs/
+Ярлыки/
+state.json
+*.log
+*.tmp
+*.bak
+*.7z
+*.exe
+*.dll
+*.vbs
